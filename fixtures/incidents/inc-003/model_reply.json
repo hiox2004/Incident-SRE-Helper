@@ -1,0 +1,6 @@
+{
+  "cause": "search-index is slow after the rebuild, so search-api latency doubled",
+  "claims": [
+    {"text": "p95 latency rose from 118 ms to 310 ms between 09:40 and 10:00", "event_id": "ev-0001"}
+  ]
+}

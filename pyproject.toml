@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "sre-copilot"
 version = "0.1.0"
@@ -6,7 +10,6 @@ requires-python = ">=3.11"
 dependencies = [
     "langgraph",
     "typer",
-    "rich",
     "pydantic",
     "pyyaml",
 ]
@@ -14,8 +17,15 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
 
+[project.scripts]
+sre-copilot = "sre_copilot.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.ruff]
 line-length = 100
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src", "."]

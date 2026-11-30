@@ -117,6 +117,7 @@ Recommended policy:
 - **Action:** add a startup self-check and a CI test on all three OSes:
   ```python
   import sqlite3
+
   con = sqlite3.connect(":memory:")
   con.execute("CREATE VIRTUAL TABLE t USING fts5(x)")
   ```

@@ -1,12 +1,15 @@
 # Python
 __pycache__/
 *.pyc
+*.egg-info/
 .venv/
 .pytest_cache/
 .ruff_cache/
 
-# Local runtime data (never commit)
-reports/
+# Local runtime output (never commit)
+runs/*
+!runs/README.md
+evals/results/
 *.sqlite
 logs/
 .env

@@ -1,0 +1,6 @@
+{
+  "cause": "checkout-api 5xx errors started after the 14:05 deploy of checkout-api",
+  "claims": [
+    {"text": "5xx rate rose from 0.2% to 3.1% between 14:00 and 14:15", "event_id": "ev-0001"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "inc-002",
+  "symptom": "payments time out at peak hours",
+  "service": "payments-api",
+  "start_time": "2026-11-28T18:20:00Z",
+  "source": "fixture"
+}

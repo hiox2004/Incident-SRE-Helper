@@ -1,0 +1,4 @@
+component: checkout-api
+known_cause: bad change in the checkout-api deploy at 14:05
+area: generic
+holdout: false

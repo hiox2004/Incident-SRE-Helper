@@ -1,0 +1,9 @@
+{
+  "panel": "search-api p95 latency (ms)",
+  "points": [
+    {"t": "09:30", "value": 120},
+    {"t": "09:40", "value": 118},
+    {"t": "09:50", "value": 260},
+    {"t": "10:00", "value": 310}
+  ]
+}

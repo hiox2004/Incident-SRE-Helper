@@ -1,0 +1,9 @@
+{
+  "panel": "payments-db connection pool wait (ms)",
+  "points": [
+    {"t": "18:00", "value": 5},
+    {"t": "18:10", "value": 6},
+    {"t": "18:20", "value": 40},
+    {"t": "18:30", "value": 95}
+  ]
+}

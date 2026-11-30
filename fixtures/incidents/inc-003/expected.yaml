@@ -1,0 +1,4 @@
+component: search-index
+known_cause: index rebuild left the search index cold, so queries are slow
+area: generic
+holdout: true

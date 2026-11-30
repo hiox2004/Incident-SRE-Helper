@@ -1,0 +1,7 @@
+{
+  "id": "inc-001",
+  "symptom": "checkout returns 500 errors for some users",
+  "service": "checkout-api",
+  "start_time": "2026-11-28T14:05:00Z",
+  "source": "fixture"
+}

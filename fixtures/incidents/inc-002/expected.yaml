@@ -1,0 +1,4 @@
+component: payments-db
+known_cause: connection pool exhausted in payments-db
+area: generic
+holdout: false

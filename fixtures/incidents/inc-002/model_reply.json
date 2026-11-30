@@ -1,0 +1,6 @@
+{
+  "cause": "payments-db connection pool is exhausted, so payments-api requests wait and time out",
+  "claims": [
+    {"text": "pool wait rose from 5 ms to 95 ms between 18:00 and 18:30", "event_id": "ev-0001"}
+  ]
+}
