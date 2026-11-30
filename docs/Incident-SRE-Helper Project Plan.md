@@ -1,6 +1,6 @@
 # Incident-SRE-Helper: Project Plan
 
-Nov 30, 2026 · @Meher
+Nov 30, 2026
 
 ## What we are building
 
