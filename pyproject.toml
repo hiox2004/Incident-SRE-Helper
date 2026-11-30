@@ -1,0 +1,21 @@
+[project]
+name = "sre-copilot"
+version = "0.1.0"
+description = "Terminal copilot for on-call SREs: reads runbooks and telemetry, suggests causes, never changes systems."
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph",
+    "typer",
+    "rich",
+    "pydantic",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

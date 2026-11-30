@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime data (never commit)
+reports/
+*.sqlite
+logs/
+.env
+.env.*
+secrets/
+
+# Private working notes
+courtroom/
